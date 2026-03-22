@@ -24,12 +24,6 @@
     font: var(--text-md);
 }
 
-h1 {
-    font: var(--heading1);
-    color: var(--text-color-primary);
-    margin-bottom: 8px;
-}
-
 #more-infor {
     display: flex;
     flex-direction: column;
@@ -43,4 +37,17 @@ h1 {
     align-items: center;
     gap: 8px;
     font: var(--text-md);
+}
+
+#photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 24px;
+    padding: 24px 0px;
+}
+
+#photo-gallery img{
+    width: 286px;
+    height: 286px;
 }
