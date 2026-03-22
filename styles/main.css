@@ -1,0 +1,46 @@
+#about-section {
+    display: flex;
+    justify-content: space-between;
+    place-items: center;
+    padding-block: 32px;
+}
+
+#profile-infor {
+    display: inherit;
+    align-items: center;
+    gap: 32px;
+}
+
+#profile-infor img {
+    width: 176px;
+    height: 176px;
+}
+
+#profile-infor div {
+    max-width: 384px;
+}
+
+#profile-infor p {
+    font: var(--text-md);
+}
+
+h1 {
+    font: var(--heading1);
+    color: var(--text-color-primary);
+    margin-bottom: 8px;
+}
+
+#more-infor {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 16px;
+    max-width: 280px;
+}
+
+#more-infor li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font: var(--text-md);
+}
