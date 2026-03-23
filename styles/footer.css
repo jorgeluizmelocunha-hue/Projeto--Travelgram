@@ -1,0 +1,17 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 24px;
+    font: var(--text-md);
+    align-items: center;
+}
+
+#links {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+}
+
+#links li {
+    padding: 4px;
+}
